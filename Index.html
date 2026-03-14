@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabji Wala</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>सब्जी वाला</header>
+
+<div class="container">
+<div class="card"><h3>आलू</h3><p>₹40 / kg</p><button onclick="orderWhatsApp('आलू')">ऑर्डर करें</button></div>
+<div class="card"><h3>प्याज</h3><p>₹50 / kg</p><button onclick="orderWhatsApp('प्याज')">ऑर्डर करें</button></div>
+<div class="card"><h3>टमाटर</h3><p>₹35 / kg</p><button onclick="orderWhatsApp('टमाटर')">ऑर्डर करें</button></div>
+<div class="card"><h3>भिंडी</h3><p>₹60 / kg</p><button onclick="orderWhatsApp('भिंडी')">ऑर्डर करें</button></div>
+<div class="card"><h3>बैगन</h3><p>₹45 / kg</p><button onclick="orderWhatsApp('बैगन')">ऑर्डर करें</button></div>
+</div>
+
+<footer>ऑर्डर करने के लिए संपर्क करें: <a href="tel:9910544964">9910544964</a></footer>
+
+<script>
+const myNumber = "919910544964";
+function orderWhatsApp(item){
+  const message = encodeURIComponent(`नमस्ते, मैं ${item} का ऑर्डर देना चाहता हूँ।`);
+  window.open(`https://wa.me/${myNumber}?text=${message}`, "_blank");
+}
+</script>
+</body>
+</html>
